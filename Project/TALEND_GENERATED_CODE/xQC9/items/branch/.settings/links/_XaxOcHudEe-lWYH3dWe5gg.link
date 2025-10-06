@@ -1,0 +1,59 @@
+{
+  "itemId" : "_XaxOcHudEe-lWYH3dWe5gg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_wcfTgHUbEe-uMp2Viqnk_g",
+    "parameterList" : [ {
+      "id" : "_8IPwAHUbEe-uMp2Viqnk_g",
+      "name" : "db_host"
+    }, {
+      "id" : "_8IPwAXUbEe-uMp2Viqnk_g",
+      "name" : "db_port"
+    }, {
+      "id" : "_8IPwAnUbEe-uMp2Viqnk_g",
+      "name" : "db_user"
+    }, {
+      "id" : "_8IPwA3UbEe-uMp2Viqnk_g",
+      "name" : "db_password"
+    }, {
+      "id" : "_8IPwBHUbEe-uMp2Viqnk_g",
+      "name" : "db_name1"
+    }, {
+      "id" : "_rzXIEHUiEe-uMp2Viqnk_g",
+      "name" : "db_name2"
+    }, {
+      "id" : "_cQICYHkBEe-sf7bkVMaUNQ",
+      "name" : "db_name3"
+    }, {
+      "id" : "_m7HI8HkCEe-sf7bkVMaUNQ",
+      "name" : "affaire_table"
+    }, {
+      "id" : "_m7HI8XkCEe-sf7bkVMaUNQ",
+      "name" : "client_table"
+    }, {
+      "id" : "_m7HI8nkCEe-sf7bkVMaUNQ",
+      "name" : "appel_offre_table"
+    }, {
+      "id" : "_m7HI83kCEe-sf7bkVMaUNQ",
+      "name" : "district_table"
+    }, {
+      "id" : "_m7HI9HkCEe-sf7bkVMaUNQ",
+      "name" : "entreprise_table"
+    }, {
+      "id" : "_m7HI9XkCEe-sf7bkVMaUNQ",
+      "name" : "region_table"
+    }, {
+      "id" : "_m7HI9nkCEe-sf7bkVMaUNQ",
+      "name" : "facture_table"
+    }, {
+      "id" : "_m7HI93kCEe-sf7bkVMaUNQ",
+      "name" : "status_affaire_table"
+    }, {
+      "id" : "_m7HI-HkCEe-sf7bkVMaUNQ",
+      "name" : "status_facture_table"
+    }, {
+      "id" : "_pPiNMHkDEe-sf7bkVMaUNQ",
+      "name" : "output_db"
+    } ]
+  } ]
+}

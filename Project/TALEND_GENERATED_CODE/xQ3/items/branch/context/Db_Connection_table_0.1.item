@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_wdJa0HUbEe-uMp2Viqnk_g" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_8IPwAHUbEe-uMp2Viqnk_g" comment="" name="db_host" prompt="db_host?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;database&quot;"/>
+  <contextParameter xmi:id="_8IPwAXUbEe-uMp2Viqnk_g" comment="" name="db_port" prompt="db_port?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;5432&quot;"/>
+  <contextParameter xmi:id="_8IPwAnUbEe-uMp2Viqnk_g" comment="" name="db_user" prompt="db_user?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;postgres&quot;"/>
+  <contextParameter xmi:id="_8IPwA3UbEe-uMp2Viqnk_g" comment="" name="db_password" prompt="db_password?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;user&quot;"/>
+  <contextParameter xmi:id="_8IPwBHUbEe-uMp2Viqnk_g" comment="" name="db_name1" prompt="db_name1?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;a_3221_db&quot;"/>
+  <contextParameter xmi:id="_rzXIEHUiEe-uMp2Viqnk_g" comment="" name="db_name2" prompt="db_name2?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;b_5000_db&quot;"/>
+  <contextParameter xmi:id="_cQICYHkBEe-sf7bkVMaUNQ" comment="" name="db_name3" prompt="db_name3?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;c_1200_db&quot;"/>
+  <contextParameter xmi:id="_m7HI8HkCEe-sf7bkVMaUNQ" comment="" name="affaire_table" prompt="affaire_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Affaire&quot;"/>
+  <contextParameter xmi:id="_m7HI8XkCEe-sf7bkVMaUNQ" comment="" name="client_table" prompt="client_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Client&quot;"/>
+  <contextParameter xmi:id="_m7HI8nkCEe-sf7bkVMaUNQ" comment="" name="appel_offre_table" prompt="appel_offre_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Appel_Offre&quot;"/>
+  <contextParameter xmi:id="_m7HI83kCEe-sf7bkVMaUNQ" comment="" name="district_table" prompt="district_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;District&quot;"/>
+  <contextParameter xmi:id="_m7HI9HkCEe-sf7bkVMaUNQ" comment="" name="entreprise_table" prompt="entreprise_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Entreprise&quot;"/>
+  <contextParameter xmi:id="_m7HI9XkCEe-sf7bkVMaUNQ" comment="" name="region_table" prompt="region_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Region&quot;"/>
+  <contextParameter xmi:id="_m7HI9nkCEe-sf7bkVMaUNQ" comment="" name="facture_table" prompt="facture_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Facture&quot;"/>
+  <contextParameter xmi:id="_m7HI93kCEe-sf7bkVMaUNQ" comment="" name="status_affaire_table" prompt="status_affaire_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;Status_Affaire&quot;"/>
+  <contextParameter xmi:id="_m7HI-HkCEe-sf7bkVMaUNQ" comment="" name="status_facture_table" prompt="status_facture_table?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;status_facture&quot;"/>
+  <contextParameter xmi:id="_pPiNMHkDEe-sf7bkVMaUNQ" comment="" name="output_db" prompt="output_db?" promptNeeded="true" repositoryContextId="built-in" type="id_String" value="&quot;output_db&quot;"/>
+</talendfile:ContextType>

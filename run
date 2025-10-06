@@ -1,0 +1,31 @@
+FROM ubuntu:20.04
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    POSTGRES_USER=postgres \
+    POSTGRES_PASSWORD=user
+
+RUN apt-get update && \
+    apt-get upgrade -y && \
+    apt-get install -y --no-install-recommends \
+        openjdk-17-jdk \
+        python3 \
+        python3-pip \
+        curl \
+        bash \
+        postgresql \
+        postgresql-client \
+        ca-certificates \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip3 install matplotlib
+RUN pip3 install numpy
+RUN pip3 install pandas
+RUN pip3 install reportlab
+
+
+EXPOSE 5432 8080
+
+COPY ./Project/ /Project/
+
+CMD service postgresql start && bash -c "./Project/auto.sh"
